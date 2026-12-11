@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Qatt/Scenes/MainMenu.unity
+    guid: ba692ceb4b45217499a8b0901dc427cf
+  - enabled: 1
+    path: Assets/Qatt/Scenes/Level1_Soudah.unity
+    guid: cbd10912c0176114aaefb18a6105e6f9
+  - enabled: 1
+    path: Assets/Qatt/Scenes/Level2_RijalAlmaa.unity
+    guid: 7aaea1d4f45df1842bee64f525011d56
+  - enabled: 1
+    path: Assets/Qatt/Scenes/Level3_Majlis.unity
+    guid: a33b48e2c28297148a7d007e63eeb15c
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 3590b91b4603b465dbb4216d601bff33, type: 3}
+  m_UseUCBPForAssetBundles: 0

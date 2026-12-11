@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 038f528bab88144439f1464a0bd01522, type: 3}
+  m_Name: Alfalfa
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: 8
+  displayName: "\u0628\u0631\u0633\u064A\u0645"
+  icon: {fileID: 21300000, guid: 32efc9d96ea39e549b60b9433ed6c878, type: 3}
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  isIngredient: 1
+  reusable: 0
+  description: "\u0623\u0648\u0631\u0627\u0642 \u0628\u0631\u0633\u064A\u0645 \u062E\u0636\u0631\u0627\u0621
+    \u0637\u0627\u0632\u062C\u0629."

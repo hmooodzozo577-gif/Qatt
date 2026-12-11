@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 038f528bab88144439f1464a0bd01522, type: 3}
+  m_Name: Gum
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  id: 2
+  displayName: "\u0635\u0645\u063A"
+  icon: {fileID: 21300000, guid: 1087c94a9b16d71449dccdcf082444b7, type: 3}
+  tint: {r: 1, g: 1, b: 1, a: 1}
+  isIngredient: 1
+  reusable: 1
+  description: "\u0635\u0645\u063A \u0623\u0643\u0627\u0633\u064A\u0627 \u0644\u0632\u062C
+    \u064A\u062B\u0628\u0651\u062A \u0627\u0644\u0644\u0648\u0646 \u0639\u0644\u0649
+    \u0627\u0644\u062C\u062F\u0627\u0631."
